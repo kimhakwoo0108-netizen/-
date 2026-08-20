@@ -1,0 +1,6 @@
+{
+  "name": "의왕시 평생학습 포털",
+  "description": "의왕시 평생학습 및 의왕학습레일 시즌2 맞춤형 강좌 신청, 학습공간 탐색, 인생도서관 모바일 최적화 반응형 포털",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

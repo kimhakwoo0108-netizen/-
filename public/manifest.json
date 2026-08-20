@@ -1,0 +1,17 @@
+{
+  "short_name": "의왕평생학습",
+  "name": "의왕시 평생학습 포털 (의왕학습레일)",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ko-KR"
+}
